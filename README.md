@@ -6,8 +6,9 @@
 
 A two-star verdict on the human condition, squeezed into a single
 sentence: the visuals are spectacular, the maintenance schedule is not.
-Sleep, tears, a self-biting tongue, and a warranty that quietly lapses
-at thirty all get their moment in the complaint.
+Sleep, tears, a self-biting tongue, walking into a room and forgetting
+why, and a support desk of shrugging fellow humans all get their moment
+in the complaint.
 
 ## Try it
 
